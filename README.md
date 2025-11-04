@@ -128,7 +128,7 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ganeshshinde-2003&show_icons=true&locale=en" alt="ganeshshinde-2003" /></p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ganeshshinde-2003" alt="ganeshshinde-2003" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ganeshshinde-2003&theme=onedark" alt="ganeshshinde-2003" /></a> </p>
 
 <h3 align="left">🔥   My Stats :</h3>
 
