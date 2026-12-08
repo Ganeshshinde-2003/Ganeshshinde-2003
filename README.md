@@ -1,138 +1,47 @@
-<h1 align="center">Hii 👋, I'm Ganesh Shinde</h1>
-<h3 align="center">A passionate Web & Mobile App Developer from India</h3>
+# Hi, I'm Ganesh Shinde
 
-<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/rajpratyush/rajpratyush/master/me_1.gif">
+I'm a software engineer in India. I build LLM agents, web apps and mobile apps, mostly in TypeScript and Python.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ganeshshinde-2003&label=Profile%20views&color=0e75b6&style=flat" alt="ganeshshinde-2003" /> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0E5484?style=for-the-badge&logo=netlify&logoColor=white)](https://ganeshshinde2003.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dev-ganesh-shinde/) [![Blog](https://img.shields.io/badge/Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://blogs-by-ganesh-shinde.hashnode.dev/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/gani_shinde) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sindheganesh2004@gmail.com)
 
-<p align="left"> <a href="https://twitter.com/gani_shinde" target="blank"><img src="https://img.shields.io/twitter/follow/gani_shinde?logo=twitter&style=for-the-badge" alt="gani_shinde" /></a> </p>
+## Things I've shipped
 
-- 🔭 I’m currently working on **Generative AI**
+The code for these is private. The apps are live, so you can try them.
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://ganeshshinde2003.netlify.app/)
+### [LookAfter](https://www.lookafterai.health/): AI health companion
 
-- 📝 I regularly write articles on [Hashnode](https://blogs-by-ganesh-shinde.hashnode.dev/)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.lookafterai.health) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/in/app/lookafter-ai/id6786725245)
 
-- 💬 Ask me about **Flutter, ReactJS, JavaScript, NodeJS, NextJS & Firebase**
+React Native app with a Python backend on GCP. I tuned retrieval for the in-app assistant and measured it on an eval set of 41 questions I wrote: 97.6% hit@1 and 100% hit@4.
 
-- 📫 How to reach me **sindheganesh2004@gmail.com**
+### [W'supMate](https://www.heywsup.life): meet people who want to do the same thing
 
-- 📄 Know about my experiences in [My Resume](https://drive.google.com/drive/folders/1pzchcF2CCVue8axQ1cfp2xM5xg1O9dy5)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.lookafter.wsup.prod) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/wsupmate/id6825712555)
 
-- 😍 Know more about me [AllLinks](https://ganeshshinde.bio.link/)
+200+ users across Google Play and the App Store. I built the app, the TypeScript backend and an X bot, working with the founder.
 
-- ⚡ Fun fact I speak fluent binary - 01100110 01110101 01101110!
+The part of the bot I like: code decides the flow and the model only rewords replies. A validator swaps in fixed text if a rewrite drops a detail. Rewrites are saved and reused, so in tests 1,000 people saying hi cost 3 model calls.
 
+### PickSipGo: cafe pre-order and rewards, live in the UK
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/gani_shinde" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="gani_shinde" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ganesh shinde" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ganesh shinde" height="30" width="40" /></a>
-<a href="https://instagram.com/gani_shinde20" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gani_shinde20" height="30" width="40" /></a>
-<a href="https://hashnode.com/@ShindeGanesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@shindeganesh" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/dsub_121" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="dsub_121" height="30" width="40" /></a>
-</p>
+Mobile app, two Next.js dashboards and a Firebase backend.
 
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.picksipgo.userapp) [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/gb/app/picsipgo/id6826096589)
 
-<h3 align="left">🛠 Language and tools</h3>
+## Where I've worked
 
-###
+### Black Duck: Software Engineer
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-original.svg" height="40" alt="heroku logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" height="40" alt="electron logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="40" alt="solidity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="40" alt="threejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/MetaMask_Fox.svg/2048px-MetaMask_Fox.svg.png" height="40" alt="metamask logo"  />
-</div>
+I build AI agents for the software development lifecycle and developer tooling around code security.
 
-###
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ganeshshinde-2003&show_icons=true&locale=en&layout=compact" alt="ganeshshinde-2003" /></p>
+### Bewell: Founding AI and Full Stack Engineer
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ganeshshinde-2003&show_icons=true&locale=en" alt="ganeshshinde-2003" /></p>
+I took an AI health analysis platform from zero to production and owned the React frontend, the Python backend and the AI work. The LLM pipeline reads health reports of about 60K tokens, returns structured JSON, and checks every output before a user sees it. Turnaround went from 2-5 days to under 60 seconds.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ganeshshinde-2003" alt="ganeshshinde-2003" /></a> </p>
+## What I work with
 
-<h3 align="left">🔥   My Stats :</h3>
+<img src="https://skillicons.dev/icons?i=ts,python,nodejs,react,nextjs,fastapi,postgres,firebase,docker,gcp,vitest&perline=11" alt="TypeScript, Python, Node.js, React, Next.js, FastAPI, PostgreSQL, Firebase, Docker, GCP, Vitest" />
 
-###
+Plus React Native, Convex, LLM tool calling, RAG, evals, Playwright and pytest.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ganeshshinde-2003&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
+Happy to walk through the architecture of any of these on a call.
